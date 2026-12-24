@@ -26,7 +26,10 @@ Tools in progress. Each one will be listed here once it is released.</sub>
 <br>
 <br>
 
-研究と実測の記録 / Notes<br>
+研究と実測 / Research<br>
+[vernier-src](https://github.com/yohakucraft/vernier-src) — PCM sample rate conversion in Rust: one FIR prototype, exact timing across tracks<br>
+[laminar-sdm](https://github.com/yohakucraft/laminar-sdm) — Stereo PCM to DSD in Rust, with a noise shaper you can design<br>
+[laminar-hull-sdm](https://github.com/yohakucraft/laminar-hull-sdm) — Stereo PCM to DSD in Rust, in one pass with a loop that stays bounded up to full scale<br>
 [ffmpeg-soxr-precision](https://github.com/yohakucraft/ffmpeg-soxr-precision) — soxr in FFmpeg: precision=28 is limited by a 24-bit significand
 
 <br>
